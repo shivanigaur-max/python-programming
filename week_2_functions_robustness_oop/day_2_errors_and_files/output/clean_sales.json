@@ -1,0 +1,92 @@
+[
+  {
+    "order_id": 1001,
+    "customer": "Anna",
+    "revenue": 9990.0
+  },
+  {
+    "order_id": 1002,
+    "customer": "Björn",
+    "revenue": 1599.0
+  },
+  {
+    "order_id": 1003,
+    "customer": "Cecilia",
+    "revenue": 250.0
+  },
+  {
+    "order_id": 1004,
+    "customer": "Anna",
+    "revenue": 299.0
+  },
+  {
+    "order_id": 1005,
+    "customer": "David",
+    "revenue": 349.0
+  },
+  {
+    "order_id": 1008,
+    "customer": "Cecilia",
+    "revenue": 9990.0
+  },
+  {
+    "order_id": 1009,
+    "customer": "David",
+    "revenue": 177.0
+  },
+  {
+    "order_id": 1010,
+    "customer": "Anna",
+    "revenue": -799.5
+  },
+  {
+    "order_id": 1011,
+    "customer": "Eva",
+    "revenue": 698.0
+  },
+  {
+    "order_id": 1012,
+    "customer": "Björn",
+    "revenue": 598.0
+  },
+  {
+    "order_id": 1013,
+    "customer": "",
+    "revenue": 449.0
+  },
+  {
+    "order_id": 1014,
+    "customer": "Cecilia",
+    "revenue": 59.0
+  },
+  {
+    "order_id": 1015,
+    "customer": "David",
+    "revenue": 9990.0
+  },
+  {
+    "order_id": 1016,
+    "customer": "Anna",
+    "revenue": 100.0
+  },
+  {
+    "order_id": 1017,
+    "customer": "Eva",
+    "revenue": 449.0
+  },
+  {
+    "order_id": 1018,
+    "customer": "Björn",
+    "revenue": 349.0
+  },
+  {
+    "order_id": 1019,
+    "customer": "Cecilia",
+    "revenue": 897.0
+  },
+  {
+    "order_id": 1020,
+    "customer": "David",
+    "revenue": 799.5
+  }
+]
